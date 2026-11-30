@@ -23,3 +23,10 @@
 ## 현황 고치기
 
 `index.html`의 각 `.team` 카드 안 `team__line`(한 줄 요약)과 `tasks` 목록(세부 항목)만 수정하면 됩니다.
+
+## 배포 메모
+
+- 공개 주소: <https://ionymusic-cmyk.github.io/Yujin-secretary-office/>
+- GitHub Pages 소스: **`gh-pages` 브랜치 / 루트**. `main`에 올린 내용을 사이트에 반영하려면 `git push origin main:gh-pages`(필요하면 `--force`)까지 해 주세요.
+- API로 Pages 설정을 바꾸는 권한은 없어서(Pages API 403) `gh-pages` 브랜치 방식으로 운영합니다.
+- `styles.css` · `app.js`를 고치면 `index.html`의 `?v=` 숫자를 올려 캐시를 갱신하세요.
