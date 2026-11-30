@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>유진 님 전용 비서실 · 홍이</title>
+<meta name="theme-color" content="#FFF6EC">
+<meta name="description" content="유진 님만을 위한 작은 비서실 — 4개 팀 현황판과 오늘의 할 일, 메모를 한눈에.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="유진 비서실">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="blobs" aria-hidden="true">
+  <span class="blob blob--pink"></span>
+  <span class="blob blob--mint"></span>
+  <span class="blob blob--butter"></span>
+</div>
+
+<main class="wrap">
+
+  <!-- 히어로 -->
+  <header class="hero card">
+    <div class="hero__art">
+      <picture>
+        <source srcset="assets/office.webp" type="image/webp">
+        <img src="assets/office.png" alt="햇살 드는 우드 톤 사무실에서 홍이와 네 팀 비서들이 각자 자리에서 일하고 있는 그림" width="1000" height="1000" fetchpriority="high" decoding="async">
+      </picture>
+    </div>
+    <div class="hero__text">
+      <p class="hero__eyebrow">🏢 오늘도 열려 있는 작은 사무실</p>
+      <h1 class="hero__title">유진 님 전용 <span class="hl">비서실</span></h1>
+      <p class="hero__lead">음악·공고, 블로그·클립, 쿠팡·체험단, 청약·지원금·일정까지<br class="br-pc"> 네 팀이 매일 유진 님 하루를 정리해 드려요.</p>
+      <div class="hero__meta">
+        <span class="pill pill--pink">총괄 · 홍이</span>
+        <span class="pill pill--date" id="todayPill">오늘</span>
+      </div>
+      <p class="hero__greet" id="greeting">안녕하세요, 유진 님 :)</p>
+    </div>
+  </header>
+
+  <!-- 오늘의 포인트 -->
+  <section class="points card" aria-label="오늘의 포인트">
+    <h2 class="points__title">📌 오늘의 포인트</h2>
+    <ul class="points__list">
+      <li><span class="time">14:00</span><span class="what">블로그 검색 노출 반영 확인</span></li>
+      <li><span class="time">12/03</span><span class="what">채용 지원 1건 열람 결과</span></li>
+      <li><span class="time">12/04</span><span class="what">애드포스트 검수 결과 · 체험단 3건 발표</span></li>
+      <li><span class="time">12/20</span><span class="what">정기 예약 1건 유지 중</span></li>
+    </ul>
+  </section>
+
+  <!-- 팀 현황판 -->
+  <section class="section" aria-labelledby="teamsTitle">
+    <div class="section__head">
+      <h2 class="section__title" id="teamsTitle">4개 팀 현황판</h2>
+      <p class="section__hint">카드를 누르면 자세한 업무가 펼쳐져요</p>
+    </div>
+
+    <div class="teams">
+      <!-- 음악·공고팀 -->
+      <article class="team card" style="--accent:#F3A8BC; --accent-soft:#FDE3EA;">
+        <button class="team__head" type="button" aria-expanded="false" aria-controls="team-music">
+          <span class="team__emoji" aria-hidden="true">🎹</span>
+          <span class="team__titles">
+            <span class="team__name">음악·공고팀</span>
+            <span class="team__line">지원 1건 결과 대기 · 공고 자동 감시 중</span>
+          </span>
+          <span class="team__chev" aria-hidden="true"></span>
+        </button>
+        <div class="team__body" id="team-music">
+          <div class="team__inner">
+            <ul class="tasks">
+              <li><span class="task__k">채용 지원</span><span class="task__v">1건 지원 완료 · <b>12/03 14:00</b> 열람 확인 예정</span></li>
+              <li><span class="task__k">영상음악 공고</span><span class="task__v">하루 3회(10·14·19시) 자동 확인 · <b>회신 대기 3건</b></span></li>
+              <li><span class="task__k">작업 리마인드</span><span class="task__v">매일 <b>10:30 · 15:30</b> 음악 작업 알림</span></li>
+            </ul>
+            <p class="team__foot"><span class="dot"></span> 오늘 할 일: 지원서 마무리본 확인</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 블로그·클립팀 -->
+      <article class="team card" style="--accent:#7FC8A9; --accent-soft:#DFF3E9;">
+        <button class="team__head" type="button" aria-expanded="false" aria-controls="team-blog">
+          <span class="team__emoji" aria-hidden="true">📸</span>
+          <span class="team__titles">
+            <span class="team__name">블로그·클립팀</span>
+            <span class="team__line">이웃 121명 · 13호까지 발행 완료</span>
+          </span>
+          <span class="team__chev" aria-hidden="true"></span>
+        </button>
+        <div class="team__body" id="team-blog">
+          <div class="team__inner">
+            <ul class="tasks">
+              <li><span class="task__k">여행 블로그</span><span class="task__v"><b>1~13호</b> 발행 · 이웃 <b>121명</b></span></li>
+              <li><span class="task__k">검색 노출</span><span class="task__v">제보 5회 접수 완료 · 오늘 <b>14:00</b> 반영 확인</span></li>
+              <li><span class="task__k">애드포스트</span><span class="task__v">미디어 검수 중 · <b>12/04 10:00</b> 결과 확인</span></li>
+              <li><span class="task__k">네이버 클립</span><span class="task__v"><b>3건</b> 업로드 · 4주차 리워드 적립(12월 말 지급 예정)</span></li>
+            </ul>
+            <p class="team__foot"><span class="dot"></span> 다음 알림: 오늘 14:00 색인 재확인</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 쿠팡·체험단팀 -->
+      <article class="team card" style="--accent:#EFC46B; --accent-soft:#FBF0D3;">
+        <button class="team__head" type="button" aria-expanded="false" aria-controls="team-shop">
+          <span class="team__emoji" aria-hidden="true">📦</span>
+          <span class="team__titles">
+            <span class="team__name">쿠팡·체험단팀</span>
+            <span class="team__line">리뷰 102건 · 8,972점</span>
+          </span>
+          <span class="team__chev" aria-hidden="true"></span>
+        </button>
+        <div class="team__body" id="team-shop">
+          <div class="team__inner">
+            <ul class="tasks">
+              <li><span class="task__k">쿠팡 리뷰</span><span class="task__v"><b>102건</b> 등록 · 누적 <b>8,972점</b> · 오늘 2건 완료</span></li>
+              <li><span class="task__k">체험단</span><span class="task__v"><b>4건</b> 신청 · 오늘 1건 / 12/04 3건 발표 대기</span></li>
+              <li><span class="task__k">숙소·이벤트</span><span class="task__v">발표 대기 2건 · 공공기관 이벤트 12/01부터 순차 발표</span></li>
+            </ul>
+            <p class="team__foot"><span class="dot"></span> 오늘 할 일: 사진 2건 보내주시면 리뷰 마무리</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 청약·지원금·일정팀 -->
+      <article class="team card" style="--accent:#B6A6E3; --accent-soft:#ECE6FA;">
+        <button class="team__head" type="button" aria-expanded="false" aria-controls="team-home">
+          <span class="team__emoji" aria-hidden="true">🏡</span>
+          <span class="team__titles">
+            <span class="team__name">청약·지원금·일정팀</span>
+            <span class="team__line">청약 하루 1회 점검 · 예약 1건 유지</span>
+          </span>
+          <span class="team__chev" aria-hidden="true"></span>
+        </button>
+        <div class="team__body" id="team-home">
+          <div class="team__inner">
+            <ul class="tasks">
+              <li><span class="task__k">청약 모니터링</span><span class="task__v">매일 <b>09:30</b> 자동 점검 · 오늘 조건 맞는 공고 없음</span></li>
+              <li><span class="task__k">지원금·환급</span><span class="task__v">신청 가능한 건 생기면 바로 알림</span></li>
+              <li><span class="task__k">정기 예약</span><span class="task__v"><b>12/20(일) 14:30</b> 1건 유지 중</span></li>
+            </ul>
+            <p class="team__foot"><span class="dot"></span> 오늘 전화 2건: 연금 감액 문의 · 주차비 환불</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 할 일 & 메모 -->
+  <section class="section" aria-labelledby="myTitle">
+    <div class="section__head">
+      <h2 class="section__title" id="myTitle">내 할 일 &amp; 메모</h2>
+      <p class="section__hint">이 브라우저에만 저장돼요 (새로고침해도 그대로)</p>
+    </div>
+
+    <div class="two-col">
+      <div class="card panel">
+        <h3 class="panel__title">✅ 할 일 <span class="badge" id="todoCount">0개 남음</span></h3>
+        <form class="todo-form" id="todoForm" autocomplete="off">
+          <label class="sr-only" for="todoInput">할 일 입력</label>
+          <input id="todoInput" class="input" type="text" placeholder="예) 체험단 발표 확인하기" maxlength="80">
+          <button class="btn btn--add" type="submit" aria-label="할 일 추가">+</button>
+        </form>
+        <ul class="todos" id="todoList"></ul>
+        <p class="empty" id="todoEmpty">아직 할 일이 없어요. 편하게 적어 두세요 🌷</p>
+        <button class="linkbtn" id="clearDone" type="button" hidden>완료한 일 지우기</button>
+      </div>
+
+      <div class="card panel">
+        <h3 class="panel__title">📝 메모장 <span class="saved" id="memoSaved">자동 저장</span></h3>
+        <label class="sr-only" for="memo">메모</label>
+        <textarea id="memo" class="memo" placeholder="떠오르는 생각, 다음에 할 일, 남편에게 말할 것… 무엇이든 적어 두세요."></textarea>
+      </div>
+    </div>
+  </section>
+
+  <!-- 요청 복사 -->
+  <section class="section" aria-labelledby="reqTitle">
+    <div class="section__head">
+      <h2 class="section__title" id="reqTitle">홍이에게 요청하기</h2>
+      <p class="section__hint">버튼을 누르면 복사돼요 → 피클에 붙여넣기</p>
+    </div>
+    <div class="card chips-card">
+      <div class="chips" id="chips">
+        <button class="chip" type="button" data-copy="오늘 비서실 현황 보고해 줘">오늘 비서실 현황 보고해 줘</button>
+        <button class="chip" type="button" data-copy="새 공고 확인해 줘">새 공고 확인해 줘</button>
+        <button class="chip" type="button" data-copy="블로그 색인 확인해 줘">블로그 색인 확인해 줘</button>
+        <button class="chip" type="button" data-copy="쿠팡 리뷰 몇 건 남았어?">쿠팡 리뷰 몇 건 남았어?</button>
+        <button class="chip" type="button" data-copy="체험단 발표 결과 알려 줘">체험단 발표 결과 알려 줘</button>
+        <button class="chip" type="button" data-copy="이번 주 일정 정리해 줘">이번 주 일정 정리해 줘</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p>🏢 유진 님 전용 비서실 · 총괄 홍이</p>
+    <p class="foot__small">현황은 홍이가 직접 정리한 내용이에요. 할 일·메모는 이 기기에만 저장되고 어디에도 전송되지 않아요.</p>
+  </footer>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
